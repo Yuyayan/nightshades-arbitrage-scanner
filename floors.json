@@ -19,7 +19,7 @@
     "zombies": 600
   },
   "updatedAt": "2026-12-07T22:43:32.517796+00:00",
-  "checkedAt": "2026-12-07T22:43:32.517796+00:00",
+  "checkedAt": "2026-12-08T07:53:10.225566+00:00",
   "floorComplete": 4,
   "offerComplete": 4,
   "errors": {
@@ -29,6 +29,7 @@
     "watchers_html": "HTTP Error 403: Forbidden",
     "knights_stats": "HTTP Error 401: Unauthorized",
     "knights_html": "HTTP Error 403: Forbidden",
+    "zombies_stats": "HTTP Error 401: Unauthorized",
     "zombies_html": "HTTP Error 403: Forbidden"
   }
 }
