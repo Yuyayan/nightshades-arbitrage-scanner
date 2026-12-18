@@ -1,10 +1,10 @@
 {
   "source": "OpenSea public collection data",
   "floors": {
-    "ghosts": 0.003499,
+    "ghosts": 0.003497,
     "watchers": 0.00219,
     "knights": 0.004989,
-    "zombies": 0.002389
+    "zombies": 0.002387
   },
   "offers": {
     "ghosts": 0.0026,
@@ -18,8 +18,8 @@
     "knights": 600,
     "zombies": 600
   },
-  "updatedAt": "2026-12-18T03:52:51.968166+00:00",
-  "checkedAt": "2026-12-18T03:52:51.968166+00:00",
+  "updatedAt": "2026-12-18T10:08:53.354164+00:00",
+  "checkedAt": "2026-12-18T10:08:53.354164+00:00",
   "floorComplete": 4,
   "offerComplete": 4,
   "errors": {
