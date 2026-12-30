@@ -1,8 +1,8 @@
 {
   "source": "OpenSea public collection data",
   "floors": {
-    "ghosts": 0.00307,
-    "watchers": 0.0025,
+    "ghosts": 0.002825,
+    "watchers": 0.002398,
     "knights": 0.00435,
     "zombies": 0.002999
   },
@@ -18,14 +18,12 @@
     "knights": 600,
     "zombies": 600
   },
-  "updatedAt": "2026-12-29T18:55:45.611406+00:00",
-  "checkedAt": "2026-12-30T05:59:49.538130+00:00",
+  "updatedAt": "2026-12-30T13:58:11.353933+00:00",
+  "checkedAt": "2026-12-30T13:58:11.353933+00:00",
   "floorComplete": 4,
   "offerComplete": 4,
   "errors": {
-    "ghosts_stats": "HTTP Error 401: Unauthorized",
     "ghosts_html": "HTTP Error 403: Forbidden",
-    "watchers_stats": "HTTP Error 401: Unauthorized",
     "watchers_html": "HTTP Error 403: Forbidden",
     "knights_stats": "HTTP Error 401: Unauthorized",
     "knights_html": "HTTP Error 403: Forbidden",
