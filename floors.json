@@ -3,8 +3,8 @@
   "floors": {
     "ghosts": 0.002597,
     "watchers": 0.0022,
-    "knights": 0.00435,
-    "zombies": 0.002648
+    "knights": 0.004289,
+    "zombies": 0.002388
   },
   "offers": {
     "ghosts": 0.0026,
@@ -18,14 +18,13 @@
     "knights": 600,
     "zombies": 600
   },
-  "updatedAt": "2026-12-30T20:35:43.008702+00:00",
-  "checkedAt": "2026-12-30T20:35:43.008702+00:00",
+  "updatedAt": "2026-12-31T01:17:17.790296+00:00",
+  "checkedAt": "2026-12-31T01:17:17.790296+00:00",
   "floorComplete": 4,
   "offerComplete": 4,
   "errors": {
     "ghosts_html": "HTTP Error 403: Forbidden",
     "watchers_html": "HTTP Error 403: Forbidden",
-    "knights_stats": "HTTP Error 401: Unauthorized",
     "knights_html": "HTTP Error 403: Forbidden",
     "zombies_html": "HTTP Error 403: Forbidden"
   }
